@@ -1,8 +1,8 @@
 {
-  "versao": "2.4.1.1",
-  "mensagem": "A versão 2.4.1.1 do Simulador está disponível.",
-  "url_download": "https://github.com/WellingtondosREIS/simulador-update/releases/download/v2.4.1.1/SetupSimuladorComandos-2.4.1.1.exe",
-  "url_download_windows": "https://github.com/WellingtondosREIS/simulador-update/releases/download/v2.4.1.1/SetupSimuladorComandos-2.4.1.1.exe",
-  "url_download_macos": "https://github.com/WellingtondosREIS/simulador-update/releases/download/v2.4.1.1/SimuladorComandos-2.4.1.1-macos.dmg",
-  "url_download_linux": "https://github.com/WellingtondosREIS/simulador-update/releases/download/v2.4.1.1/SimuladorComandos-2.4.1.1-linux.tar.gz"
+  "versao": "2.4.1.2",
+  "mensagem": "A versão 2.4.1.2 do Simulador está disponível.",
+  "url_download": "https://github.com/WellingtondosREIS/simulador-update/releases/download/v2.4.1.2/SetupSimuladorComandos-2.4.1.2.exe",
+  "url_download_windows": "https://github.com/WellingtondosREIS/simulador-update/releases/download/v2.4.1.2/SetupSimuladorComandos-2.4.1.2.exe",
+  "url_download_macos": "https://github.com/WellingtondosREIS/simulador-update/releases/download/v2.4.1.2/SimuladorComandos-2.4.1.2-macos.dmg",
+  "url_download_linux": "https://github.com/WellingtondosREIS/simulador-update/releases/download/v2.4.1.2/SimuladorComandos-2.4.1.2-linux.tar.gz"
 }
